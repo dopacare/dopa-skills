@@ -56,10 +56,7 @@ These skills were written against Dopa API version 1.6. The live [documentation]
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under the [MIT License](LICENSE).
 
-## بالعربية
-
 <div dir="rtl">
-
 **دوبا** منصة سحابية لإدارة العيادات والمراكز الطبية. تجمع المواعيد والملفات الطبية والفواتير والتأمين والمخزون والتقارير والتواصل مع المرضى في نظام واحد.
 
 يحتوي هذا المستودع على مهارات مفتوحة المصدر تعلّم المساعد الذكي كيف يستخدم واجهة دوبا البرمجية (API) بطريقة صحيحة وآمنة. ومن استخداماتها:
